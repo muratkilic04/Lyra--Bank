@@ -1,0 +1,47 @@
+# ===== Visual Studio / Rider =====
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ===== .NET build output =====
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# ===== ASP.NET local secrets =====
+# Never commit the production secrets file; keep a local copy if you need one.
+BankAPI/appsettings.Production.local.json
+BankAPI/.env
+BankAPI/*.pfx
+
+# Local dev Gmail/JWT/DB credentials — do NOT commit.
+# Copy appsettings.Development.sample.json on first clone and fill in yourself.
+BankAPI/appsettings.Development.json
+
+# ===== Node / Vite =====
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Local frontend env files — keep .env.example committed
+bank-frontend/.env
+bank-frontend/.env.local
+bank-frontend/.env.*.local
+bank-frontend/.env.production
+
+# ===== Logs =====
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
