@@ -13,6 +13,11 @@ obj/
 *.exe
 *.pdb
 
+# Publish output contains real production secrets — NEVER commit
+BankAPI/publish/
+publish/
+*.zip
+
 # ===== ASP.NET local secrets =====
 # Never commit the production secrets file; keep a local copy if you need one.
 BankAPI/appsettings.Production.local.json
